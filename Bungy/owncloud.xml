@@ -38,6 +38,6 @@
   <Version></Version>
   <WebUI>http://[IP]:[PORT:80]/</WebUI>
   <Banner>http://i.imgur.com/eUAGaPA.png</Banner>
-  <Icon>http://i.imgur.com/EX4qL2V.png</Icon>
+  <Icon>https://raw.githubusercontent.com/jshridha/templates/master/images/owncloud-icon.png</Icon>
   <ExtraParams></ExtraParams>
 </Container>
